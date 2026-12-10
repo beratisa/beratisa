@@ -169,7 +169,12 @@ G10 FX trading desk and financial aggregator, one `docker compose up`.
 - **Quant level 1**: six quant methods combined into a BUY / SELL / HOLD / DO NOTHING matrix on 15M · 1H · 4H · 1D with a paper blotter
 - Pine Script strategies for TradingView (EUR/USD, mean-reversion, macro-driven); Caddy gateway and Cloudflare tunnel for remote access
 
-*Screenshots on request (runs privately with live broker data).*
+<table>
+<tr><td width="50%" valign="top"><a href="screenshots/tb_agents_grid.jpg"><img src="screenshots/tb_agents_grid.jpg" alt="10-agent decision grid across the G10 pairs"></a><br><sub>10-agent decision grid across the G10 pairs</sub></td><td width="50%" valign="top"><a href="screenshots/tb_agents_eurusd.jpg"><img src="screenshots/tb_agents_eurusd.jpg" alt="Agent statements for one pair, with the desk-lead summary"></a><br><sub>Agent statements for one pair, with the desk-lead summary</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/tb_agents_decision_path.jpg"><img src="screenshots/tb_agents_decision_path.jpg" alt="Decision path: Chartist → Sceptic → Guardian → Architect"></a><br><sub>Decision path: Chartist → Sceptic → Guardian → Architect</sub></td><td width="50%" valign="top"><a href="screenshots/tb_agents_chain.jpg"><img src="screenshots/tb_agents_chain.jpg" alt="Decision chain: each agent passes its statement to the next"></a><br><sub>Decision chain: each agent passes its statement to the next</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/tb_agents_cycles.jpg"><img src="screenshots/tb_agents_cycles.jpg" alt="Scheduled agent cycles (Europe open, London peak, NY overlap, US close)"></a><br><sub>Scheduled agent cycles (Europe open, London peak, NY overlap, US close)</sub></td><td width="50%" valign="top"><a href="screenshots/tb_agents_health.jpg"><img src="screenshots/tb_agents_health.jpg" alt="Service health: bridge, desk, quant, stocks, webhook"></a><br><sub>Service health: bridge, desk, quant, stocks, webhook</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/tb_desk_picker.jpg"><img src="screenshots/tb_desk_picker.jpg" alt="Desk picker: G10 FX and US / Europe equities"></a><br><sub>Desk picker: G10 FX and US / Europe equities</sub></td><td width="50%" valign="top"><a href="screenshots/tb_markets.jpg"><img src="screenshots/tb_markets.jpg" alt="Markets: live TradingView chart"></a><br><sub>Markets: live TradingView chart</sub></td></tr>
+</table>
 
 ---
 

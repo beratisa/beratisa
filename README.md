@@ -36,6 +36,10 @@ Marketing and sales site for the AutoParts 360 SaaS, hand-built static site on *
 - **6-demo landing page** with per-language Open Graph images and campaign short links (`/6demos=en`); Google Calendar demo booking
 - Cloudflare `_redirects` / `_headers`, Email Routing; no framework, no build step, fast on mobile
 
+<table>
+<tr><td width="50%" valign="top"><a href="screenshots/live_b2biz_home.jpg"><img src="screenshots/live_b2biz_home.jpg" alt="Home page"></a><br><sub>Home page</sub></td><td width="50%" valign="top"><a href="screenshots/live_b2biz_erp.jpg"><img src="screenshots/live_b2biz_erp.jpg" alt="Accounting / ERP section"></a><br><sub>Accounting / ERP section</sub></td></tr>
+</table>
+
 ---
 
 ## 🚗 AutoISA — Autoparts 360
@@ -52,6 +56,19 @@ SaaS platform for auto parts dealers: one system for B2C retail, a B2B partner n
 - **B2B portal**: client-specific prices, credit limits, partner categories, dropship partners
 - Multi-language (Albanian, Macedonian, English, Turkish), purchase / sales ledgers for Kosovo, Albania and North Macedonia, daily FX rates
 
+<table>
+<tr><td width="50%" valign="top"><a href="screenshots/live_autoisa_desktop.jpg"><img src="screenshots/live_autoisa_desktop.jpg" alt="Web shop — desktop"></a><br><sub>Web shop — desktop</sub></td><td width="50%" valign="top"><a href="screenshots/autoisa_admin_oem_api.jpg"><img src="screenshots/autoisa_admin_oem_api.jpg" alt="AdminPro: inventory + Autodoc API results by OEM"></a><br><sub>AdminPro: inventory + Autodoc API results by OEM</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/autoisa_offer_builder.jpg"><img src="screenshots/autoisa_offer_builder.jpg" alt="Offer builder with RB1 / RB2 rebates"></a><br><sub>Offer builder with RB1 / RB2 rebates</sub></td><td width="50%" valign="top"><a href="screenshots/autoisa_rebate_matrix.jpg"><img src="screenshots/autoisa_rebate_matrix.jpg" alt="Rebate matrix by tier and margin class"></a><br><sub>Rebate matrix by tier and margin class</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/autoisa_b2b_portal.jpg"><img src="screenshots/autoisa_b2b_portal.jpg" alt="B2B portal: search with OEM replacements"></a><br><sub>B2B portal: search with OEM replacements</sub></td><td width="50%" valign="top"><a href="screenshots/autoisa_eshop_desktop.jpg"><img src="screenshots/autoisa_eshop_desktop.jpg" alt="Oils catalogue with filters"></a><br><sub>Oils catalogue with filters</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/autoisa_sales_audit.jpg"><img src="screenshots/autoisa_sales_audit.jpg" alt="Sales audit: who did what, by hour"></a><br><sub>Sales audit: who did what, by hour</sub></td><td width="50%" valign="top"><a href="screenshots/autoisa_sales_reports.jpg"><img src="screenshots/autoisa_sales_reports.jpg" alt="Sales reports and observations"></a><br><sub>Sales reports and observations</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/autoisa_sales_receipts.jpg"><img src="screenshots/autoisa_sales_receipts.jpg" alt="Sales & receipts"></a><br><sub>Sales & receipts</sub></td><td width="50%" valign="top"><a href="screenshots/autoisa_receivables_ageing.jpg"><img src="screenshots/autoisa_receivables_ageing.jpg" alt="Receivables ageing"></a><br><sub>Receivables ageing</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/autoisa_customers_gdpr.jpg"><img src="screenshots/autoisa_customers_gdpr.jpg" alt="Customer management with GDPR masking"></a><br><sub>Customer management with GDPR masking</sub></td><td width="50%" valign="top"><a href="screenshots/wms_receive.jpg"><img src="screenshots/wms_receive.jpg" alt="Warehouse app: receive by invoice"></a><br><sub>Warehouse app: receive by invoice</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="25%" valign="top"><a href="screenshots/live_autoisa_mobile.jpg"><img src="screenshots/live_autoisa_mobile.jpg" alt="Mobile web"></a><br><sub>Mobile web</sub></td><td width="25%" valign="top"><a href="screenshots/autoisa_eshop_mobile.jpg"><img src="screenshots/autoisa_eshop_mobile.jpg" alt="Mobile: vehicle selector"></a><br><sub>Mobile: vehicle selector</sub></td><td width="25%" valign="top"><a href="screenshots/autoisa_ios_vin.jpg"><img src="screenshots/autoisa_ios_vin.jpg" alt="iOS: VIN lookup"></a><br><sub>iOS: VIN lookup</sub></td><td width="25%" valign="top"><a href="screenshots/wms_lookup.jpg"><img src="screenshots/wms_lookup.jpg" alt="Warehouse app: scan lookup"></a><br><sub>Warehouse app: scan lookup</sub></td></tr>
+</table>
+
 ---
 
 ## 📦 AutoPartsDropShiper — dropship storefront
@@ -65,6 +82,11 @@ local stock second, and every card is **"Request offer"** instead of a price.
 - Vehicle categories with fitment lookup; *COMPATIBLE* badges for the chosen car
 - Offer-request basket and ticket flow; dropship **partner dashboard** (partners, commission, lead times, late tickets) for admins
 - Backups: Supabase cron → GitHub Actions → Cloudflare R2 (daily / month-end retention), restorable on any PostgreSQL server
+
+<table>
+<tr><td width="50%" valign="top"><a href="screenshots/live_dropship_desktop.jpg"><img src="screenshots/live_dropship_desktop.jpg" alt="Storefront — request-offer catalogue"></a><br><sub>Storefront — request-offer catalogue</sub></td><td width="50%" valign="top"><a href="screenshots/dropship_reports.jpg"><img src="screenshots/dropship_reports.jpg" alt="Reports: health score and insights"></a><br><sub>Reports: health score and insights</sub></td></tr>
+<tr><td width="100%" valign="top"><a href="screenshots/dropship_aging.jpg"><img src="screenshots/dropship_aging.jpg" alt="Partner dashboard: ageing and late shipments"></a><br><sub>Partner dashboard: ageing and late shipments</sub></td></tr>
+</table>
 
 ---
 
@@ -94,6 +116,16 @@ open the menu ☰ → **Back office demo** for **AdminPro** and the **B2B portal
 - Shared multi-language layer (Albanian, Macedonian, English, German); each shop has its own theme, layout, logo, fonts and copy
 - Back office demo: AdminPro with product photos, expandable OEM detail panel with catalogue photos and replacements, offers, customers; B2B price lookup with hold-to-reveal client price (RB1 / RB2 / RB3)
 
+<table>
+<tr><td width="33%" valign="top"><a href="screenshots/live_site1_desktop.jpg"><img src="screenshots/live_site1_desktop.jpg" alt="1 · AutoDita"></a><br><sub>1 · AutoDita</sub></td><td width="33%" valign="top"><a href="screenshots/live_site2_desktop.jpg"><img src="screenshots/live_site2_desktop.jpg" alt="2 · Parts Catalogue"></a><br><sub>2 · Parts Catalogue</sub></td><td width="33%" valign="top"><a href="screenshots/live_site3_desktop.jpg"><img src="screenshots/live_site3_desktop.jpg" alt="3 · Garage"></a><br><sub>3 · Garage</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="screenshots/live_site4_desktop.jpg"><img src="screenshots/live_site4_desktop.jpg" alt="4 · Track"></a><br><sub>4 · Track</sub></td><td width="33%" valign="top"><a href="screenshots/live_site5_desktop.jpg"><img src="screenshots/live_site5_desktop.jpg" alt="5 · Black Edition"></a><br><sub>5 · Black Edition</sub></td><td width="33%" valign="top"><a href="screenshots/live_site6_desktop.jpg"><img src="screenshots/live_site6_desktop.jpg" alt="6 · Pink Pop"></a><br><sub>6 · Pink Pop</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/live_demo_adminpro.jpg"><img src="screenshots/live_demo_adminpro.jpg" alt="Back-office demo: AdminPro grid"></a><br><sub>Back-office demo: AdminPro grid</sub></td><td width="50%" valign="top"><a href="screenshots/live_demo_adminpro_oem.jpg"><img src="screenshots/live_demo_adminpro_oem.jpg" alt="OEM detail panel with catalogue photos"></a><br><sub>OEM detail panel with catalogue photos</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="33%" valign="top"><a href="screenshots/live_site1_mobile.jpg"><img src="screenshots/live_site1_mobile.jpg" alt="AutoDita — mobile"></a><br><sub>AutoDita — mobile</sub></td><td width="33%" valign="top"><a href="screenshots/live_site4_mobile.jpg"><img src="screenshots/live_site4_mobile.jpg" alt="Track — mobile"></a><br><sub>Track — mobile</sub></td><td width="33%" valign="top"><a href="screenshots/live_site6_mobile.jpg"><img src="screenshots/live_site6_mobile.jpg" alt="Pink Pop — mobile"></a><br><sub>Pink Pop — mobile</sub></td></tr>
+</table>
+
 ---
 
 ## 📊 B2biz Accounting, ERP, HR & Fleet
@@ -112,6 +144,18 @@ on its own PostgreSQL database, fully containerised with **Docker** (PostgreSQL 
 - **Event bridge**: idempotent inbox / outbox; read-only connector that turns AutoISA sales and payments into journal entries
 - Tested: SQL test suites, app-contract check, Flutter tests of every page in 3 countries × 3 languages × light / dark
 
+<table>
+<tr><td width="50%" valign="top"><a href="screenshots/erp_dashboard.jpg"><img src="screenshots/erp_dashboard.jpg" alt="Dashboard"></a><br><sub>Dashboard</sub></td><td width="50%" valign="top"><a href="screenshots/erp_ledger.jpg"><img src="screenshots/erp_ledger.jpg" alt="General ledger (immutable, Red Storno)"></a><br><sub>General ledger (immutable, Red Storno)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/erp_sales.jpg"><img src="screenshots/erp_sales.jpg" alt="Sales & receivables (IFRS 15)"></a><br><sub>Sales & receivables (IFRS 15)</sub></td><td width="50%" valign="top"><a href="screenshots/erp_banking.jpg"><img src="screenshots/erp_banking.jpg" alt="Banking: camt.053 import, pain.001 batches"></a><br><sub>Banking: camt.053 import, pain.001 batches</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/erp_approvals.jpg"><img src="screenshots/erp_approvals.jpg" alt="Approvals with DB-enforced segregation of duties"></a><br><sub>Approvals with DB-enforced segregation of duties</sub></td><td width="50%" valign="top"><a href="screenshots/erp_payroll.jpg"><img src="screenshots/erp_payroll.jpg" alt="Payroll with 4-eye approval"></a><br><sub>Payroll with 4-eye approval</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/erp_hr.jpg"><img src="screenshots/erp_hr.jpg" alt="HR dashboard"></a><br><sub>HR dashboard</sub></td><td width="50%" valign="top"><a href="screenshots/erp_fleet.jpg"><img src="screenshots/erp_fleet.jpg" alt="Fleet management"></a><br><sub>Fleet management</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/erp_reports.jpg"><img src="screenshots/erp_reports.jpg" alt="Financial reports: trial balance, P&L, balance sheet"></a><br><sub>Financial reports: trial balance, P&L, balance sheet</sub></td><td width="50%" valign="top"><a href="screenshots/erp_fiscal.jpg"><img src="screenshots/erp_fiscal.jpg" alt="Fiscal compliance (ATK)"></a><br><sub>Fiscal compliance (ATK)</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="50%" valign="top"><a href="screenshots/erp_mobile_dashboard.jpg"><img src="screenshots/erp_mobile_dashboard.jpg" alt="Mobile: dashboard"></a><br><sub>Mobile: dashboard</sub></td><td width="50%" valign="top"><a href="screenshots/erp_mobile_payroll.jpg"><img src="screenshots/erp_mobile_payroll.jpg" alt="Mobile: payroll"></a><br><sub>Mobile: payroll</sub></td></tr>
+</table>
+
 ---
 
 ## 📈 TradingBot 0.2 — FX desk & financial dashboard
@@ -124,6 +168,8 @@ G10 FX trading desk and financial aggregator, one `docker compose up`.
 - **Python** desk engine with a scheduler (four daily cycles), market-data fetchers and reports; bridge that mirrors engine output into PostgreSQL and runs "Run now" commands from the app
 - **Quant level 1**: six quant methods combined into a BUY / SELL / HOLD / DO NOTHING matrix on 15M · 1H · 4H · 1D with a paper blotter
 - Pine Script strategies for TradingView (EUR/USD, mean-reversion, macro-driven); Caddy gateway and Cloudflare tunnel for remote access
+
+*Screenshots on request (runs privately with live broker data).*
 
 ---
 

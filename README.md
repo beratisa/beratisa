@@ -15,7 +15,7 @@ row-level security, edge functions, **Docker** stacks, and **Python / Rust** ser
 
 | | Project | Try it |
 |---|---|---|
-| 🌐 | [b2bizconsult.com](#-b2bizconsultcom--product-website-9-languages) — product website for the AutoParts SaaS, 9 languages | [b2bizconsult.com/en](https://b2bizconsult.com/en/) |
+| 🌐 | [b2bizconsult.com](#-b2bizconsultcom--product-website-9-languages) — product website for the AutoParts ,ERP, Accounting , HR SaaS, 9 languages | [b2bizconsult.com/en](https://b2bizconsult.com/en/) |
 | 🚗 | [AutoISA — Autoparts 360](#-autoisa--autoparts-360) — B2C / B2B auto parts platform | [auto-isa.com](https://auto-isa.com) |
 | 📦 | [AutoPartsDropShiper](#-autopartsdropshiper--dropship-storefront) — dropship storefront, Autodoc-first, request-for-offer | [autodropshipdemo.web.app](https://autodropshipdemo.web.app) |
 | 🛒 | [Multi-site auto parts marketplace](#-multi-site-auto-parts-marketplace--6-live-demos) — 6 branded web shops on one back end | [6 live demos](#-multi-site-auto-parts-marketplace--6-live-demos) |

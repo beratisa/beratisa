@@ -176,6 +176,14 @@ G10 FX trading desk and financial aggregator, one `docker compose up`.
 <tr><td width="50%" valign="top"><a href="screenshots/tb_desk_picker.jpg"><img src="screenshots/tb_desk_picker.jpg" alt="Desk picker: G10 FX and US / Europe equities"></a><br><sub>Desk picker: G10 FX and US / Europe equities</sub></td><td width="50%" valign="top"><a href="screenshots/tb_markets.jpg"><img src="screenshots/tb_markets.jpg" alt="Markets: live TradingView chart"></a><br><sub>Markets: live TradingView chart</sub></td></tr>
 </table>
 
+<table>
+<tr><td colspan="2"><b>Stocks desk — 28 US and European large caps</b></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/tbs_agent_grid.jpg"><img src="screenshots/tbs_agent_grid.jpg" alt="Daily agent grid: 25 names × 11 agents"></a><br><sub>Daily agent grid: 25 names × 11 agents</sub></td><td width="50%" valign="top"><a href="screenshots/tbs_agents.jpg"><img src="screenshots/tbs_agents.jpg" alt="10-agent decision grid for equities"></a><br><sub>10-agent decision grid for equities</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/tbs_market_review.jpg"><img src="screenshots/tbs_market_review.jpg" alt="Market review: S&P 500, Nasdaq 100, Magnificent 7"></a><br><sub>Market review: S&P 500, Nasdaq 100, Magnificent 7</sub></td><td width="50%" valign="top"><a href="screenshots/tbs_earnings.jpg"><img src="screenshots/tbs_earnings.jpg" alt="Earnings scorecard by company"></a><br><sub>Earnings scorecard by company</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="screenshots/tbs_heatmap.jpg"><img src="screenshots/tbs_heatmap.jpg" alt="Heatmap, sector rotation and indices"></a><br><sub>Heatmap, sector rotation and indices</sub></td><td width="50%" valign="top"><a href="screenshots/tbs_forecasts.jpg"><img src="screenshots/tbs_forecasts.jpg" alt="Forecast poll: weekly analyst consensus"></a><br><sub>Forecast poll: weekly analyst consensus</sub></td></tr>
+<tr><td width="100%" valign="top"><a href="screenshots/tbs_quant_matrix.jpg"><img src="screenshots/tbs_quant_matrix.jpg" alt="Quant level 1: strategy × timeframe matrix"></a><br><sub>Quant level 1: strategy × timeframe matrix</sub></td></tr>
+</table>
+
 ---
 
 ## Tech stack
